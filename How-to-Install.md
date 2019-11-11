@@ -1,4 +1,6 @@
-You need download entire SWF and put the Five folders into your wwwroot or htdocs._(We have an exemplary image below.)_
+You need download entire SWF and put the Five folders into your wwwroot or htdocs.
+
+_(We have an exemplary image below.)_
 
 <img src="https://raw.githubusercontent.com/Wulles/eyethatseeseverything/master/Screenshot_5.png">
 
