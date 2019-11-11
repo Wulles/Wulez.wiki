@@ -19,3 +19,5 @@ furnidata.load.url                     /gamedata/furnidata.xml
 base                                   /gordon/PRODUCTION-201904011212-888653470/
 Habbo.swf                              /gordon/PRODUCTION-201904011212-888653470/Wulez.swf
 ```
+
+> [Click here to download the Full Wulez r3 SWF](https://bit.ly/2Q0FaCc).
