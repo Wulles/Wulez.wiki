@@ -1,5 +1,3 @@
-## <img src="https://raw.githubusercontent.com/Wulles/eyethatseeseverything/master/icon_10.png"> How to install Wulez
-
 You need download entire SWF and put the Five folders into your wwwroot or htdocs._(We have an exemplary image below.)_
 
 <img src="https://raw.githubusercontent.com/Wulles/eyethatseeseverything/master/Screenshot_5.png">
